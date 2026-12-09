@@ -1,4 +1,10 @@
 {
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "My Android App",
+  "scripts": {
+    "build": "echo Build started"
+  },
   "dependencies": {
     "@capacitor/android": "^9.1.1",
     "@capacitor/core": "^9.1.1"
